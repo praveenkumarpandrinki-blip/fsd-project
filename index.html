@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Skill Gap Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Resume Skill Gap Analyzer</h1>
+
+  <textarea id="resumeInput" placeholder="Paste your resume here..."></textarea>
+
+  <div class="controls">
+    <select id="jobRole">
+      <option value="frontend">Frontend Developer</option>
+      <option value="backend">Backend Developer</option>
+      <option value="fullstack">Full Stack Developer</option>
+      <option value="datascience">Data Scientist</option>
+    </select>
+
+    <button onclick="analyzeResume()">Analyze Resume</button>
+  </div>
+
+  <div id="result" class="hidden">
+    <h2>Analysis Result</h2>
+
+    <div class="score-box">
+      <span id="score">0</span>
+      <p>Score</p>
+    </div>
+
+    <div class="section">
+      <h3>Detected Skills</h3>
+      <ul id="detectedSkills"></ul>
+    </div>
+
+    <div class="section">
+      <h3>Missing Skills</h3>
+      <ul id="missingSkills"></ul>
+    </div>
+
+    <div class="section">
+      <h3>Suggestions</h3>
+      <ul id="suggestions"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
